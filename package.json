@@ -1,0 +1,25 @@
+{
+  "name": "popcateum-deposit-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "build": "forge build --root foundry && node scripts/check-build.mjs",
+    "check": "node scripts/deploy.mjs check",
+    "account": "node scripts/deploy.mjs account",
+    "deploy": "node scripts/deploy.mjs deploy",
+    "deploy:v2": "node scripts/deploy.mjs deploy-v2"
+  },
+  "dependencies": {
+    "@inquirer/password": "5.3.1",
+    "@scure/bip39": "2.4.0",
+    "viem": "2.58.6"
+  },
+  "devDependencies": {
+    "@foundry-rs/anvil": "1.7.1",
+    "@foundry-rs/forge": "1.7.1"
+  }
+}

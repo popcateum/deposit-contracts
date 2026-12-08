@@ -1,0 +1,7 @@
+node_modules/
+foundry/cache/
+foundry/out/
+deployments/
+.env
+.env.*
+!.env.example
